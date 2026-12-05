@@ -1,4 +1,4 @@
-# 💫 About Me
+# 📌About Me
 
 👋 Hi, I'm Tasleem!<br><br>🎯 Aspiring Data Analyst with a background in Information Systems Management.<br><br>📊 I enjoy working with data, cleaning datasets, analysing business trends, and creating meaningful insights through dashboards and reports.<br><br>💻 **Skills & Tools**<br>- **Excel** – Data Cleaning, Power Query, PivotTables, Formulas & Reporting<br>- **SQL** – Joins, Subqueries, CTEs, Aggregate Functions, String Functions, Date Functions & Window Functions<br>- **Power BI** – Data Modelling, DAX, Power Query & Dashboard Development<br>- **Python** – Fundamentals, Variables, Data Types, Operators, Conditional Statements, Loops & Functions<br><br>📁 **Projects**<br>- Retail Sales Analysis using SQL, Excel & Power BI<br>- Customer Churn Analysis using Excel<br>- Employee Attrition Analysis using Power BI<br><br>🌱 Currently improving my data analysis and problem-solving skills through hands-on projects.<br><br>🤝 Open to learning opportunities and entry-level Data Analyst roles.<br><br>📫 Let's connect and learn together!
 
